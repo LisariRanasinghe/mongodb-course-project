@@ -106,33 +106,35 @@ def add_grading():
     print("Grading added!")
 print("Grading added!")
 
-while True:
-    print("\n1 Add Course")
-    print("2 Show Courses")
-    print("3 Update Course")
-    print("4 Delete Course")
-    print("5 Add Grading")
-    print("6 Exit")
+def main():
+    while True:
+        print("\n1 Add Course")
+        print("2 Show Courses")
+        print("3 Update Course")
+        print("4 Delete Course")
+        print("5 Add Grading")
+        print("6 Exit")
 
-    choice = input("Choose: ")
+        choice = input("Choose: ")
 
-    if choice == "1":
-        add_course()
+        if choice == "1":
+            add_course()
 
-    elif choice == "2":
-        show_courses()
+        elif choice == "2":
+            show_courses()
 
-    elif choice == "3":
-        updates_courses()
+        elif choice == "3":
+            updates_courses()
 
-    elif choice == "4":
-        delete_course()
+        elif choice == "4":
+            delete_course()
 
-    elif choice == "5":
-        add_grading()
+        elif choice == "5":
+            add_grading()
 
-    elif choice == "6":
-        break
+        elif choice == "6":
+            break
+main()
 
 
 
